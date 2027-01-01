@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f3eb">
+  <meta name="format-detection" content="telephone=no">
+  <title>Bar Ber IWAMURA | Kyoto Higashiyama Barbershop — バーバー イワムラ</title>
+  <meta name="description" content="Bar Ber IWAMURA (バーバー イワムラ) is a welcoming family-run barbershop in Kyoto Higashiyama, 3 minutes from Higashiyama Station. Men's cuts, traditional hot-towel shaves, and ladies' shaving. Cash only.">
+
+  <!-- Fonts: Editorial Kyoto serif + crisp bilingual sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data for Google Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Bar Ber IWAMURA (バーバー イワムラ)",
+    "description": "Family-run barbershop in Kyoto Higashiyama along Sanjo-dori, known for kind and attentive haircuts, traditional hot-towel shaves, and ladies' shaving. Cash only.",
+    "telephone": "+81-75-771-7823",
+    "paymentAccepted": "Cash",
+    "currenciesAccepted": "JPY",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "134 Nishimachi, Sanjo-dori Shirakawabashi Higashi-iru 2-chome",
+      "addressLocality": "Higashiyama-ku, Kyoto",
+      "addressRegion": "Kyoto",
+      "postalCode": "605-0037",
+      "addressCountry": "JP"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "19:30"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipToMain">Skip to main content</a>
+
+  <div class="pole-stripe" aria-hidden="true"></div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top">
+        <span class="brand__pole" aria-hidden="true"></span>
+        <span class="brand__text">
+          <span class="brand__name">Bar Ber IWAMURA</span>
+          <span class="brand__sub" data-i18n="brandSub">KYOTO HIGASHIYAMA · バーバー イワムラ</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria="navLabel">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#services" data-i18n="navServices">Services</a></li>
+          <li><a class="site-nav__link" href="#gallery" data-i18n="navGallery">Gallery</a></li>
+          <li><a class="site-nav__link" href="#visit" data-i18n="navVisit">Visit &amp; Hours</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language selection" data-i18n-aria="langGroupLabel">
+          <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="ja" aria-pressed="false" lang="ja">日本語</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <ul class="mobile-nav__list">
+        <li><a class="mobile-nav__link" href="#services" data-i18n="navServices">Services</a></li>
+        <li><a class="mobile-nav__link" href="#gallery" data-i18n="navGallery">Gallery</a></li>
+        <li><a class="mobile-nav__link" href="#visit" data-i18n="navVisit">Visit &amp; Hours</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow" data-i18n="heroEyebrow">Kyoto · Higashiyama · Sanjo-dori</span>
+          <h1 class="hero__title" data-i18n="heroTitle">Timeless Kyoto barbering, crafted with quiet care.</h1>
+          <p class="hero__lead" data-i18n="heroLead">
+            Just three minutes from Higashiyama Station, Bar Ber IWAMURA is a multi-generational family barbershop known for attentive cuts, classic hot-towel shaves, and warm neighborhood hospitality — welcoming locals and Kyoto visitors alike.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=Bar+Ber+IWAMURA+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span data-i18n="ctaMaps">Directions on Google Maps</span>
+            </a>
+            <a class="btn btn--outline" href="tel:0757717823">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span data-i18n="ctaCall">Call to Reserve · 075-771-7823</span>
+            </a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="fact-tile">
+              <span class="fact-tile__label" data-i18n="factHoursLabel">Opening Hours</span>
+              <span class="fact-tile__value">
+                <span>8:00 – 19:30</span>
+                <span id="open-status-pill" class="status-pill status-pill--open" aria-live="polite">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span id="open-status-text">Open in Kyoto</span>
+                </span>
+              </span>
+              <span class="fact-tile__sub" data-i18n="factClosedSub">Closed Mon, 2nd &amp; 3rd Tue</span>
+            </div>
+
+            <div class="fact-tile">
+              <span class="fact-tile__label" data-i18n="factPaymentLabel">Payment</span>
+              <span class="fact-tile__value fact-tile__value--cash" data-i18n="factPaymentVal">Cash Only (JPY)</span>
+              <span class="fact-tile__sub" data-i18n="factPaymentSub">No credit cards accepted</span>
+            </div>
+
+            <div class="fact-tile">
+              <span class="fact-tile__label" data-i18n="factAccessLabel">Location</span>
+              <span class="fact-tile__value" data-i18n="factAccessVal">Higashiyama Sta.</span>
+              <span class="fact-tile__sub" data-i18n="factAccessSub">3 min walk · 2 parking spaces</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <figure class="hero__main-frame">
+            <img
+              class="hero__main-img"
+              src="./images/facade-final.jpg"
+              width="1086"
+              height="1448"
+              fetchpriority="high"
+              alt="Exterior facade of Bar Ber IWAMURA in Higashiyama, Kyoto, with warm stucco walls and raised metal lettering"
+              data-i18n-alt="altFacadeVertical"
+            >
+          </figure>
+
+          <figure class="hero__inset">
+            <img
+              src="./images/street-sign-pole-enhanced.jpg"
+              width="864"
+              height="1152"
+              alt="Signature red, white, and green barber pole and Bar Ber IWAMURA sign along Sanjo-dori"
+              data-i18n-alt="altStreetSign"
+            >
+          </figure>
+
+          <div class="hero__badge">
+            <span class="hero__badge-rating">
+              <span class="hero__badge-stars" aria-hidden="true">★★★★★</span>
+              <span>4.7</span>
+            </span>
+            <span class="hero__badge-note" data-i18n="heroBadgeNote">Beloved Higashiyama local shop</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visitor Essentials Strip (Cash-Only Highlighted) -->
+    <section class="essentials" aria-label="Before you visit" data-i18n-aria="essentialsAria">
+      <div class="container essentials__grid">
+        <article class="notice-card notice-card--cash">
+          <div class="notice-card__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="6" width="20" height="12" rx="2"/>
+              <circle cx="12" cy="12" r="2.5"/>
+              <path d="M6 12h.01M18 12h.01"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="notice-card__title" data-i18n="noticeCashTitle">Cash Only — No Cards</h2>
+            <p class="notice-card__text" data-i18n="noticeCashText">
+              Japanese Yen (JPY) cash only. Nearby ATMs on Sanjo-dori.
+            </p>
+          </div>
+        </article>
+
+        <article class="notice-card">
+          <div class="notice-card__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="notice-card__title" data-i18n="noticeWelcomeTitle">Travelers &amp; Photos Welcome</h2>
+            <p class="notice-card__text" data-i18n="noticeWelcomeText">
+              Show a hairstyle photo on your phone — we consult with care.
+            </p>
+          </div>
+        </article>
+
+        <article class="notice-card">
+          <div class="notice-card__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <div>
+            <h2 class="notice-card__title" data-i18n="noticeEarlyTitle">Open Early from 8:00 AM</h2>
+            <p class="notice-card__text" data-i18n="noticeEarlyText">
+              Easy morning stop near Heian Shrine. 2 free parking spaces.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services & Menu Section -->
+    <section id="services" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="servicesEyebrow">Menu &amp; Prices</span>
+          <h2 class="section-title" data-i18n="servicesTitle">Thoughtful grooming, honest prices</h2>
+          <p class="section-desc" data-i18n="servicesDesc">
+            Select a category below to browse our full menu. All prices are in Japanese Yen (cash only).
+          </p>
+        </header>
+
+        <div class="menu-tabs" id="menu-tabs">
+          <div class="menu-tablist-wrap">
+            <div class="menu-tablist" role="tablist" aria-label="Service categories" data-i18n-aria="menuTablistAria">
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                id="tab-adults"
+                aria-selected="true"
+                aria-controls="panel-adults"
+                tabindex="0"
+                data-i18n="tabAdults"
+              >Adults</button>
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                id="tab-students"
+                aria-selected="false"
+                aria-controls="panel-students"
+                tabindex="-1"
+                data-i18n="tabStudents"
+              >Students &amp; Kids</button>
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                id="tab-buzz"
+                aria-selected="false"
+                aria-controls="panel-buzz"
+                tabindex="-1"
+                data-i18n="tabBuzz"
+              >Buzz Cuts</button>
+              <button
+                type="button"
+                class="menu-tab"
+                role="tab"
+                id="tab-other"
+                aria-selected="false"
+                aria-controls="panel-other"
+                tabindex="-1"
+                data-i18n="tabOther"
+              >Shave, Shampoo &amp; Color</button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Adults -->
+          <div class="menu-panel" role="tabpanel" id="panel-adults" aria-labelledby="tab-adults">
+            <div class="adult-menu-grid">
+              <article class="menu-feature-card">
+                <div class="menu-feature-card__head">
+                  <h3 class="menu-feature-card__title" data-i18n="mAdultCut">Haircut</h3>
+                  <span class="menu-price">¥2,700</span>
+                </div>
+                <p class="menu-feature-card__desc" data-i18n="mAdultCutDesc">Precision scissor cut and tailored finishing.</p>
+              </article>
+
+              <article class="menu-feature-card">
+                <div class="menu-feature-card__head">
+                  <h3 class="menu-feature-card__title" data-i18n="mAdultCutShampoo">Cut + Shampoo</h3>
+                  <span class="menu-price">¥3,000</span>
+                </div>
+                <p class="menu-feature-card__desc" data-i18n="mAdultCutShampooDesc">Haircut followed by a refreshing shampoo and blow-dry.</p>
+              </article>
+
+              <article class="menu-feature-card">
+                <div class="menu-feature-card__head">
+                  <h3 class="menu-feature-card__title" data-i18n="mAdultCutShave">Cut + Shave</h3>
+                  <span class="menu-price">¥3,300</span>
+                </div>
+                <p class="menu-feature-card__desc" data-i18n="mAdultCutShaveDesc">Haircut paired with a classic warm-towel facial shave.</p>
+              </article>
+
+              <article class="menu-feature-card menu-feature-card--featured">
+                <div class="menu-feature-card__head">
+                  <div>
+                    <span class="service-card__tag" data-i18n="tagFullCourse">Full Course</span>
+                    <h3 class="menu-feature-card__title" data-i18n="mAdultFull">Cut + Shave + Shampoo</h3>
+                  </div>
+                  <span class="menu-price">¥3,600</span>
+                </div>
+                <p class="menu-feature-card__desc" data-i18n="mAdultFullDesc">The complete traditional Japanese tokoya experience from cut to steamed towel shave and wash.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 2: Students & Kids -->
+          <div class="menu-panel" role="tabpanel" id="panel-students" aria-labelledby="tab-students" hidden>
+            <div class="menu-group-grid">
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpUniversity">University / College Students</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblCut">Haircut</span><span class="menu-price">¥2,400</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShampoo">Cut + Shampoo</span><span class="menu-price">¥2,700</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShave">Cut + Shave</span><span class="menu-price">¥3,000</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShaveShampoo">Cut + Shave + Shampoo</span><span class="menu-price">¥3,300</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpHighSchool">High School Students</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblCut">Haircut</span><span class="menu-price">¥2,200</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShampoo">Cut + Shampoo</span><span class="menu-price">¥2,400</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShave">Cut + Shave</span><span class="menu-price">¥2,400</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShaveShampoo">Cut + Shave + Shampoo</span><span class="menu-price">¥2,600</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpJuniorHigh">Junior High School</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblCut">Haircut</span><span class="menu-price">¥2,000</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShampoo">Cut + Shampoo</span><span class="menu-price">¥2,200</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpElementary">Elementary School &amp; Younger</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblCut">Haircut</span><span class="menu-price">¥1,700</span></li>
+                  <li class="price-row"><span data-i18n="lblCutShampoo">Cut + Shampoo</span><span class="menu-price">¥1,800</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpInfants">Infants &amp; Toddlers</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblCut">Haircut</span><span class="menu-price">¥2,000</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 3: Buzz Cuts -->
+          <div class="menu-panel" role="tabpanel" id="panel-buzz" aria-labelledby="tab-buzz" hidden>
+            <div class="menu-group-grid">
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpBuzzAdult">Adults &amp; University Students</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblBuzz">Buzz Cut</span><span class="menu-price">¥1,800</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShampoo">Buzz Cut + Shampoo</span><span class="menu-price">¥2,000</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShave">Buzz Cut + Shave</span><span class="menu-price">¥2,300</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzFull">Buzz Cut + Shave + Shampoo</span><span class="menu-price">¥2,500</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpBuzzHigh">High School Students</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblBuzz">Buzz Cut</span><span class="menu-price">¥1,800</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShave">Buzz Cut + Shave</span><span class="menu-price">¥2,000</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShampoo">Buzz Cut + Shampoo</span><span class="menu-price">¥2,000</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzFull">Buzz Cut + Shave + Shampoo</span><span class="menu-price">¥2,200</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpBuzzJunior">Junior High School</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblBuzz">Buzz Cut</span><span class="menu-price">¥1,800</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShampoo">Buzz Cut + Shampoo</span><span class="menu-price">¥2,000</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpBuzzElem">Elementary School &amp; Younger</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblBuzz">Buzz Cut</span><span class="menu-price">¥1,500</span></li>
+                  <li class="price-row"><span data-i18n="lblBuzzShampoo">Buzz Cut + Shampoo</span><span class="menu-price">¥1,600</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Panel 4: Shave, Shampoo & Color -->
+          <div class="menu-panel" role="tabpanel" id="panel-other" aria-labelledby="tab-other" hidden>
+            <div class="menu-group-grid menu-group-grid--three">
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpShaving">Shaving</h3>
+                <ul class="price-list">
+                  <li class="price-row">
+                    <span data-i18n="lblShaveOnly">Shave</span>
+                    <span class="menu-price">¥1,500</span>
+                  </li>
+                  <li class="price-row price-row--stack">
+                    <span>
+                      <span data-i18n="lblLadiesShave">Ladies' Shaving (with Facial Massage)</span>
+                      <span class="service-card__tag service-card__tag--warm price-row__badge" data-i18n="tagLadiesSeat">Ladies' Seat</span>
+                    </span>
+                    <span class="menu-price">¥2,800</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpShampoo">Shampoo &amp; Styling</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblShampooDry">Shampoo &amp; Blow-Dry</span><span class="menu-price">¥1,500</span></li>
+                  <li class="price-row"><span data-i18n="lblShampooSet">Shampoo &amp; Styling</span><span class="menu-price">¥2,000</span></li>
+                </ul>
+              </article>
+
+              <article class="menu-group-card">
+                <h3 class="menu-group-card__title" data-i18n="grpColorPerm">Color &amp; Perm</h3>
+                <ul class="price-list">
+                  <li class="price-row"><span data-i18n="lblHairColor">Hair Color</span><span class="menu-price">¥3,000</span></li>
+                  <li class="price-row"><span data-i18n="lblBokashiColor">Gray Blending (Bokashi Color)</span><span class="menu-price">¥2,000</span></li>
+                  <li class="price-row"><span data-i18n="lblPerm">Perm</span><span class="menu-price">¥3,000</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Helpful Bilingual Phrase Guide for Visitors -->
+        <section class="phrase-guide" aria-labelledby="phrase-guide-heading">
+          <div class="phrase-guide__header">
+            <h3 id="phrase-guide-heading" class="phrase-guide__title" data-i18n="phraseTitle">Helpful Japanese Phrases to Show Your Barber</h3>
+            <p class="phrase-guide__sub" data-i18n="phraseSub">Tap any request below to display it clearly in Japanese on your phone screen.</p>
+          </div>
+
+          <div class="phrase-accordion">
+            <details class="phrase-item" name="barber-phrases" open>
+              <summary data-i18n="p1Summary">I'd like a haircut and shampoo, please.</summary>
+              <div class="phrase-item__body">
+                <p class="phrase-item__jp" lang="ja">カットとシャンプーをお願いします。</p>
+                <p class="phrase-item__romaji">Katto to shanpū o onegaishimasu.</p>
+                <p class="phrase-item__note" data-i18n="p1Note">Great standard request if you want a haircut and wash without a full face shave.</p>
+              </div>
+            </details>
+
+            <details class="phrase-item" name="barber-phrases">
+              <summary data-i18n="p2Summary">Full course (haircut, shampoo &amp; hot-towel shave), please.</summary>
+              <div class="phrase-item__body">
+                <p class="phrase-item__jp" lang="ja">カット、シャンプー、顔剃りをお願いします。</p>
+                <p class="phrase-item__romaji">Katto, shanpū, kaozori o onegaishimasu.</p>
+                <p class="phrase-item__note" data-i18n="p2Note">The classic Japanese barbershop full service — deeply relaxing.</p>
+              </div>
+            </details>
+
+            <details class="phrase-item" name="barber-phrases">
+              <summary data-i18n="p3Summary">Could you cut it like this photo?</summary>
+              <div class="phrase-item__body">
+                <p class="phrase-item__jp" lang="ja">この写真のような感じでお願いします。</p>
+                <p class="phrase-item__romaji">Kono shashin no yō na kanji de onegaishimasu.</p>
+                <p class="phrase-item__note" data-i18n="p3Note">The easiest way to communicate your preferred length and silhouette.</p>
+              </div>
+            </details>
+
+            <details class="phrase-item" name="barber-phrases">
+              <summary data-i18n="p4Summary">Short on the sides and back, leave a little length on top.</summary>
+              <div class="phrase-item__body">
+                <p class="phrase-item__jp" lang="ja">横と後ろは短めにして、トップは少し長さを残してください。</p>
+                <p class="phrase-item__romaji">Yoko to ushiro wa mijikame ni shite, toppu wa sukoshi nagasa o nokoshite kudasai.</p>
+                <p class="phrase-item__note" data-i18n="p4Note">Useful for clean fades, tapers, and classic short cuts.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="galleryEyebrow">Inside &amp; Outside</span>
+          <h2 class="section-title" data-i18n="galleryTitle">A glimpse of Bar Ber IWAMURA</h2>
+          <p class="section-desc" data-i18n="galleryDesc">
+            Spot our green-and-red barber pole along Sanjo-dori and step inside our bright, calm Higashiyama shop. Select any photo to view it larger.
+          </p>
+        </header>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-card">
+            <button type="button" class="gallery-card__trigger" data-gallery-index="0">
+              <div class="gallery-card__media">
+                <img class="gallery-card__img gallery-card__img--facade" src="./images/facade-final.jpg" width="1086" height="1448" loading="lazy" alt="Exterior facade of Bar Ber IWAMURA in Higashiyama, Kyoto, with warm stucco walls and raised metal lettering" data-i18n-alt="altFacadeVertical">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span data-i18n="cap0">Full view of our two-story Higashiyama storefront</span>
+                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card">
+            <button type="button" class="gallery-card__trigger" data-gallery-index="1">
+              <div class="gallery-card__media">
+                <img class="gallery-card__img gallery-card__img--entrance" src="./images/entrance-final.jpg" width="1086" height="1448" loading="lazy" alt="Stone entrance pillar with the Bar Ber IWAMURA plaque and glass doorway with warm OPEN sign" data-i18n-alt="altEntrancePlaque">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span data-i18n="cap1">Stone pillar plaque &amp; welcoming glass entrance</span>
+                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card">
+            <button type="button" class="gallery-card__trigger" data-gallery-index="2">
+              <div class="gallery-card__media">
+                <img class="gallery-card__img" src="./images/interior-final.jpg" width="1448" height="1086" loading="lazy" alt="Clean, bright interior of Bar Ber IWAMURA with navy barber chairs, light wood stations, and warm lighting" data-i18n-alt="altInteriorChairs">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span data-i18n="cap2">Spotless styling stations &amp; classic navy barber chairs</span>
+                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
+              </figcaption>
+            </button>
+          </figure>
+
+          <figure class="gallery-card">
+            <button type="button" class="gallery-card__trigger" data-gallery-index="3">
+              <div class="gallery-card__media">
+                <img class="gallery-card__img" src="./images/lounge-final.jpg" width="1448" height="1086" loading="lazy" alt="Warm terracotta leather waiting sofa, wooden coat stand, greenery, and reading corner inside Bar Ber IWAMURA" data-i18n-alt="altWaitingLounge">
+              </div>
+              <figcaption class="gallery-card__caption">
+                <span data-i18n="cap3">Cozy terracotta waiting lounge &amp; reading corner</span>
+                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
+              </figcaption>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit, Hours & Access Section -->
+    <section id="visit" class="section section--alt">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="visitEyebrow">Visit Us</span>
+          <h2 class="section-title" data-i18n="visitTitle">Hours, payment &amp; directions</h2>
+          <p class="section-desc" data-i18n="visitDesc">
+            Conveniently located along Sanjo-dori in Higashiyama — a relaxed stroll from Higashiyama Station, Furukawacho Shopping Street, and the Okazaki cultural district.
+          </p>
+        </header>
+
+        <div class="visit-grid">
+          <div class="info-panel">
+            <dl class="info-list">
+              <div class="info-row">
+                <dt data-i18n="dtShop">Shop Name</dt>
+                <dd>
+                  <strong>Bar Ber IWAMURA</strong>
+                  <span class="info-row__sub" lang="ja">バーバー イワムラ（岩村理容院）</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtHours">Hours</dt>
+                <dd>
+                  <strong>8:00 – 19:30</strong>
+                  <span class="info-row__sub" data-i18n="ddClosed">Closed every Monday, plus the 2nd &amp; 3rd Tuesday of each month. Seasonal holidays (such as New Year) are posted on the front door.</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtPayment">Payment</dt>
+                <dd>
+                  <span class="payment-highlight" data-i18n="ddCashBadge">Cash Only (Japanese Yen) · No Credit Cards</span>
+                  <span class="info-row__sub" data-i18n="ddCashNote">Credit cards, debit cards, and IC/QR payments are not accepted. Please bring JPY cash.</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtPhone">Reservations &amp; Phone</dt>
+                <dd>
+                  <a href="tel:0757717823"><strong>075-771-7823</strong></a>
+                  <span class="info-row__sub" data-i18n="ddPhoneNote">Call to book a reservation, check availability, or confirm holiday hours.</span>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtAddress">Address</dt>
+                <dd>
+                  <span data-i18n="ddAddressMain">134 Nishimachi, Sanjo-dori Shirakawabashi Higashi-iru 2-chome, Higashiyama-ku, Kyoto 605-0037</span>
+                  <span class="info-row__sub" lang="ja">〒605-0037 京都府京都市東山区三条通白川橋東入二丁目西町134</span>
+                  <div class="info-actions">
+                    <button type="button" class="btn btn--subtle" id="copy-address-btn">
+                      <span data-i18n="copyAddress">Copy Japanese Address</span>
+                    </button>
+                    <a class="btn btn--subtle" href="https://www.google.com/maps/search/?api=1&query=Bar+Ber+IWAMURA+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134" target="_blank" rel="noopener noreferrer" data-i18n="openMapsSmall">Open in Google Maps</a>
+                  </div>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtAccess">Access</dt>
+                <dd>
+                  <ul class="access-bullets">
+                    <li data-i18n-html="acc1"><strong>3 min walk</strong> from Higashiyama Station (Kyoto Subway Tozai Line)</li>
+                    <li data-i18n-html="acc2"><strong>7 min walk</strong> from Higashiyama Niomon bus stop (Kyoto City Bus)</li>
+                    <li data-i18n-html="acc3"><strong>10 min walk</strong> from Sanjo Station (Keihan Main Line)</li>
+                  </ul>
+                </dd>
+              </div>
+
+              <div class="info-row">
+                <dt data-i18n="dtParking">Parking</dt>
+                <dd data-i18n="ddParking">2 free spaces available next to the shop.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="map-panel">
+            <div class="map-frame">
+              <iframe
+                title="Map showing Bar Ber IWAMURA in Higashiyama, Kyoto"
+                data-i18n-title="mapTitle"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134&t=&z=16&ie=UTF8&iwloc=&output=embed">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="pole-stripe" aria-hidden="true"></div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="footer-brand__name">Bar Ber IWAMURA</p>
+        <p class="footer-brand__desc" data-i18n="footerDesc">
+          A welcoming multi-generational barbershop along Sanjo-dori in Kyoto Higashiyama. Look for our red, white, and green barber pole.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="footer-heading" data-i18n="footerNavHeading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#gallery" data-i18n="navGallery">Gallery</a></li>
+          <li><a href="#visit" data-i18n="navVisit">Visit &amp; Hours</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer-heading" data-i18n="footerInfoHeading">Shop Info</h2>
+        <div class="footer-meta">
+          <span data-i18n="footerHours">Open 8:00 – 19:30 (Closed Mon, 2nd &amp; 3rd Tue)</span>
+          <span><span data-i18n="footerTelLabel">Reservations:</span> <a href="tel:0757717823">075-771-7823</a></span>
+          <span data-i18n="footerCash">Payment: Cash Only (JPY)</span>
+          <span lang="ja">〒605-0037 京都市東山区三条通白川橋東入二丁目西町134</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <span>© <span id="year">2026</span> Bar Ber IWAMURA · Kyoto Higashiyama</span>
+      <span data-i18n="footerNote">Sanjo-dori, Higashiyama-ku, Kyoto</span>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog: Photo Gallery Lightbox -->
+  <dialog id="lightbox-dialog" class="lightbox-dialog" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-bar">
+        <h1 id="lightbox-title" class="lightbox-title" data-i18n="lightboxTitle">Shop Photo</h1>
+        <form method="dialog">
+          <button type="submit" class="lightbox-close" autofocus data-i18n="closeBtn">Close</button>
+        </form>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn--subtle" id="lightbox-prev" data-i18n="prevBtn">Prev</button>
+          <button type="button" class="btn btn--subtle" id="lightbox-next" data-i18n="nextBtn">Next</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mobile-Only Quick Action Bar for Travelers on the Go -->
+  <nav class="mobile-dock" aria-label="Quick actions" data-i18n-aria="mobileDockAria">
+    <a class="mobile-dock__item mobile-dock__item--primary" href="https://www.google.com/maps/search/?api=1&query=Bar+Ber+IWAMURA+%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134" target="_blank" rel="noopener noreferrer">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      <span data-i18n="dockMaps">Maps</span>
+    </a>
+    <a class="mobile-dock__item" href="tel:0757717823">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span data-i18n="dockCall">Call to Reserve</span>
+    </a>
+  </nav>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
