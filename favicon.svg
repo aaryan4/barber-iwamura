@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="glass-tube">
+      <rect x="21" y="15" width="22" height="34" rx="3"/>
+    </clipPath>
+    <linearGradient id="cap-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c9c2b5"/>
+      <stop offset="35%" stop-color="#faf6ee"/>
+      <stop offset="70%" stop-color="#b8b0a2"/>
+      <stop offset="100%" stop-color="#8b8376"/>
+    </linearGradient>
+    <linearGradient id="glass-gloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0f1f18" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark pine Kyoto tile background -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#163729"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#f7f3eb" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Top silver finial & cap -->
+  <circle cx="32" cy="8.5" r="3.2" fill="url(#cap-metal)"/>
+  <rect x="18.5" y="11" width="27" height="4.5" rx="2.2" fill="url(#cap-metal)"/>
+
+  <!-- Glass cylinder with Bar Ber IWAMURA's signature red, white & green stripes -->
+  <g clip-path="url(#glass-tube)">
+    <rect x="21" y="15" width="22" height="34" fill="#fffdf9"/>
+    <g transform="rotate(-35 32 32)">
+      <rect x="4" y="-8" width="56" height="7" fill="#1e7a4f"/>
+      <rect x="4" y="4" width="56" height="7" fill="#d1492f"/>
+      <rect x="4" y="16" width="56" height="7" fill="#1e7a4f"/>
+      <rect x="4" y="28" width="56" height="7" fill="#d1492f"/>
+      <rect x="4" y="40" width="56" height="7" fill="#1e7a4f"/>
+      <rect x="4" y="52" width="56" height="7" fill="#d1492f"/>
+      <rect x="4" y="64" width="56" height="7" fill="#1e7a4f"/>
+    </g>
+    <rect x="21" y="15" width="22" height="34" fill="url(#glass-gloss)"/>
+  </g>
+  <rect x="21" y="15" width="22" height="34" rx="2.5" fill="none" stroke="#0d2219" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Bottom silver cap & finial -->
+  <rect x="18.5" y="48.5" width="27" height="4.5" rx="2.2" fill="url(#cap-metal)"/>
+  <circle cx="32" cy="55.5" r="3" fill="url(#cap-metal)"/>
+</svg>

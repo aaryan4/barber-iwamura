@@ -779,6 +779,10 @@ html[lang="ja"] .hero__title {
   padding-block: var(--section-space);
 }
 
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
 .section--alt {
   background: var(--bg-stone);
   border-block: 1px solid var(--border-subtle);
@@ -1096,30 +1100,12 @@ html[lang="ja"] .menu-group-card__title {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
-  transition: transform 0.45s var(--ease-out);
+  transition: scale 0.45s var(--ease-out);
 }
 
 .gallery-card__trigger:hover .gallery-card__img,
 .gallery-card__trigger:focus-visible .gallery-card__img {
-  transform: scale(1.04);
-}
-
-.gallery-card__caption {
-  padding: 0.85rem 1rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  font-size: 0.875rem;
-  color: var(--ink-secondary);
-  background: var(--bg-card);
-}
-
-.gallery-card__zoom {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--accent-pine);
-  flex-shrink: 0;
+  scale: 1.035;
 }
 
 /* ==========================================================================
@@ -1271,14 +1257,7 @@ html[lang="ja"] .menu-group-card__title {
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: 0.04em;
-  margin: 0 0 0.45rem;
-}
-
-.footer-brand__desc {
   margin: 0;
-  font-size: 0.88rem;
-  color: var(--ink-on-dark-muted);
-  max-inline-size: 24rem;
 }
 
 .footer-heading {
@@ -1505,5 +1484,78 @@ dialog::backdrop {
   .info-actions .btn {
     flex: 1 1 auto;
     min-block-size: 2.65rem;
+  }
+}
+
+/* ==========================================================================
+   Scroll-Driven Parallax (Hero Layered Depth & Gallery Picture-Window Glide)
+   Native CSS Scroll-Driven Animations with IntersectionObserver JS fallback
+   ========================================================================== */
+@keyframes hero-bg-parallax {
+  from {
+    transform: translateY(-5%) scale(1.12);
+  }
+  to {
+    transform: translateY(5%) scale(1.12);
+  }
+}
+
+@keyframes hero-inset-parallax {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: translateY(-42px);
+  }
+}
+
+@keyframes gallery-window-parallax {
+  from {
+    transform: translateY(-7%) scale(1.16);
+  }
+  to {
+    transform: translateY(7%) scale(1.16);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    .hero__media {
+      view-timeline: --hero-parallax block;
+    }
+
+    .hero__main-img {
+      will-change: transform;
+      animation: hero-bg-parallax linear both;
+      animation-timeline: --hero-parallax;
+      animation-range: exit-crossing 0% exit 100%;
+    }
+
+    .hero__inset {
+      will-change: transform;
+      animation: hero-inset-parallax linear both;
+      animation-timeline: --hero-parallax;
+      animation-range: cover 35% exit 100%;
+    }
+
+    .gallery-card__media {
+      view-timeline: --gallery-card block;
+    }
+
+    .gallery-card__img {
+      will-change: transform;
+      animation: gallery-window-parallax linear both;
+      animation-timeline: --gallery-card;
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__main-img,
+  .hero__inset,
+  .gallery-card__img {
+    animation: none;
+    transform: none;
   }
 }

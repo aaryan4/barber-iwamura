@@ -24,27 +24,26 @@
       factHoursLabel: 'Opening Hours',
       factClosedSub: 'Closed Mon, 2nd & 3rd Tue',
       factPaymentLabel: 'Payment',
-      factPaymentVal: 'Cash Only (JPY)',
-      factPaymentSub: 'No credit cards accepted',
+      factPaymentVal: 'Cash & QR Only',
+      factPaymentSub: 'No card payments accepted',
       factAccessLabel: 'Location',
       factAccessVal: 'Higashiyama Sta.',
-      factAccessSub: '3 min walk · 2 parking spaces',
+      factAccessSub: '3 min walk from station',
 
       statusOpen: 'Open now in Kyoto',
       statusClosedToday: 'Closed today (regular holiday)',
       statusClosedHours: 'Closed now (8:00–19:30 JST)',
 
       essentialsAria: 'Before you visit',
-      noticeCashTitle: 'Cash Only — No Cards',
-      noticeCashText: 'Japanese Yen (JPY) cash only. Nearby ATMs on Sanjo-dori.',
+      noticeCashTitle: 'Cash & QR Only — No Cards',
+      noticeCashText: 'Japanese Yen (JPY) cash & QR payments only. No cards.',
       noticeWelcomeTitle: 'Travelers & Photos Welcome',
       noticeWelcomeText: 'Show a hairstyle photo on your phone — we consult with care.',
       noticeEarlyTitle: 'Open Early from 8:00 AM',
-      noticeEarlyText: 'Easy morning stop near Heian Shrine. 2 free parking spaces.',
+      noticeEarlyText: 'Easy morning stop along Sanjo-dori near Heian Shrine.',
 
       servicesEyebrow: 'Menu & Prices',
       servicesTitle: 'Thoughtful grooming, honest prices',
-      servicesDesc: 'Select a category below to browse our full menu. All prices are in Japanese Yen (cash only).',
       menuTablistAria: 'Service categories',
       tabAdults: 'Adults',
       tabStudents: 'Students & Kids',
@@ -94,9 +93,6 @@
 
       galleryEyebrow: 'Inside & Outside',
       galleryTitle: 'A glimpse of Bar Ber IWAMURA',
-      galleryDesc:
-        'Spot our green-and-red barber pole along Sanjo-dori and step inside our bright, calm Higashiyama shop. Select any photo to view it larger.',
-      zoomLabel: 'View',
       cap0: 'Full view of our two-story Higashiyama storefront',
       cap1: 'Stone pillar plaque & welcoming glass entrance',
       cap2: 'Spotless styling stations & classic navy barber chairs',
@@ -110,15 +106,13 @@
 
       visitEyebrow: 'Visit Us',
       visitTitle: 'Hours, payment & directions',
-      visitDesc:
-        'Conveniently located along Sanjo-dori in Higashiyama — a relaxed stroll from Higashiyama Station, Furukawacho Shopping Street, and the Okazaki cultural district.',
       dtShop: 'Shop Name',
       dtHours: 'Hours',
       ddClosed:
         'Closed every Monday, plus the 2nd & 3rd Tuesday of each month. Seasonal holidays (such as New Year) are posted on the front door.',
       dtPayment: 'Payment',
-      ddCashBadge: 'Cash Only (Japanese Yen) · No Credit Cards',
-      ddCashNote: 'Credit cards, debit cards, and IC/QR payments are not accepted. Please bring JPY cash.',
+      ddCashBadge: 'Cash & QR Payments Only · No Card Payments',
+      ddCashNote: 'Credit and debit cards are not accepted. Please pay with JPY cash or QR payment.',
       dtPhone: 'Reservations & Phone',
       ddPhoneNote: 'Call to book a reservation, check availability, or confirm holiday hours.',
       dtAddress: 'Address',
@@ -130,17 +124,13 @@
       acc1: '<strong>3 min walk</strong> from Higashiyama Station (Kyoto Subway Tozai Line)',
       acc2: '<strong>7 min walk</strong> from Higashiyama Niomon bus stop (Kyoto City Bus)',
       acc3: '<strong>10 min walk</strong> from Sanjo Station (Keihan Main Line)',
-      dtParking: 'Parking',
-      ddParking: '2 free spaces available next to the shop.',
       mapTitle: 'Map showing Bar Ber IWAMURA in Higashiyama, Kyoto',
 
-      footerDesc:
-        'A welcoming multi-generational barbershop along Sanjo-dori in Kyoto Higashiyama. Look for our red, white, and green barber pole.',
       footerNavHeading: 'Explore',
       footerInfoHeading: 'Shop Info',
       footerHours: 'Open 8:00 – 19:30 (Closed Mon, 2nd & 3rd Tue)',
       footerTelLabel: 'Reservations:',
-      footerCash: 'Payment: Cash Only (JPY)',
+      footerCash: 'Payment: Cash & QR Only (No Cards)',
       footerNote: 'Sanjo-dori, Higashiyama-ku, Kyoto',
 
       lightboxTitle: 'Shop Photo',
@@ -170,27 +160,26 @@
       factHoursLabel: '営業時間',
       factClosedSub: '定休：毎週月曜・第2・第3火曜',
       factPaymentLabel: 'お支払い方法',
-      factPaymentVal: '現金のみ',
-      factPaymentSub: 'カード・電子マネー不可',
+      factPaymentVal: '現金・QR決済のみ',
+      factPaymentSub: 'カード決済不可',
       factAccessLabel: 'アクセス',
       factAccessVal: '地下鉄「東山駅」すぐ',
-      factAccessSub: '徒歩約3分・駐車場2台あり',
+      factAccessSub: '地下鉄東西線 徒歩約3分',
 
       statusOpen: '営業中（京都時間）',
       statusClosedToday: '本日は定休日です',
       statusClosedHours: '営業時間外（8:00〜19:30）',
 
       essentialsAria: 'ご来店前のご案内',
-      noticeCashTitle: 'お支払いは現金のみです',
-      noticeCashText: '日本円の現金のみ対応（カード・電子マネー不可）。',
+      noticeCashTitle: '現金・QR決済のみ（カード不可）',
+      noticeCashText: '日本円の現金とQR決済に対応。クレジットカード不可。',
       noticeWelcomeTitle: 'スタイル写真のお持ち込み歓迎',
       noticeWelcomeText: 'ご希望の写真をお見せください。丁寧にご相談いたします。',
-      noticeEarlyTitle: '朝8:00から営業・駐車場あり',
-      noticeEarlyText: 'お出かけ前にも便利。店舗横に駐車場2台分あります。',
+      noticeEarlyTitle: '朝8:00から営業',
+      noticeEarlyText: 'お仕事前や平安神宮・三条通散策の前にも立ち寄りやすい時間です。',
 
       servicesEyebrow: 'メニュー・料金表',
       servicesTitle: '丁寧な施術を、良心的な料金で',
-      servicesDesc: 'カテゴリを選んで料金をご覧いただけます。お支払いは日本円の現金のみとなります。',
       menuTablistAria: 'メニューカテゴリ',
       tabAdults: '一般カット',
       tabStudents: '学生・お子様',
@@ -240,9 +229,6 @@
 
       galleryEyebrow: '店舗・店内ギャラリー',
       galleryTitle: 'バーバー イワムラの雰囲気',
-      galleryDesc:
-        '三条通の緑が入ったサインポールから、清潔感あふれる店内まで。写真をクリックすると大きくご覧いただけます。',
-      zoomLabel: '拡大',
       cap0: '東山・三条通に佇む二階建ての店舗外観',
       cap1: '石積みの柱に掲げた看板と明るい入口',
       cap2: '明るく清潔な施術スペースとクラシックな理容椅子',
@@ -256,15 +242,13 @@
 
       visitEyebrow: '店舗情報・アクセス',
       visitTitle: '営業時間・お支払い・地図',
-      visitDesc:
-        '地下鉄東山駅から徒歩約3分。三条通沿い、古川町商店街や平安神宮・岡崎エリアからもすぐの便利な立地です。',
       dtShop: '店舗名',
       dtHours: '営業時間',
       ddClosed:
         '定休日：毎週月曜日、第2・第3火曜日（年末年始などの特別休業日は店頭カレンダーにてお知らせいたします）',
       dtPayment: 'お支払い方法',
-      ddCashBadge: '現金のみ（クレジットカード・電子マネー不可）',
-      ddCashNote: '恐れ入りますが、お支払いは日本円の現金にてお願いいたします。',
+      ddCashBadge: '現金・QR決済のみ（カード決済不可）',
+      ddCashNote: 'クレジットカード・デビットカードはご利用いただけません。現金またはQR決済にてお支払いください。',
       dtPhone: 'ご予約・お電話',
       ddPhoneNote: 'ご予約・空き状況の確認はお電話にて承っております。',
       dtAddress: '住所',
@@ -276,17 +260,13 @@
       acc1: '京都市営地下鉄東西線「東山駅」より<strong>徒歩約3分</strong>',
       acc2: '京都市営バス「東山仁王門」バス停より<strong>徒歩約7分</strong>',
       acc3: '京阪本線「三条駅」より<strong>徒歩約10分</strong>',
-      dtParking: '駐車場',
-      ddParking: 'あり（店舗横に2台分）',
       mapTitle: '京都・東山 バーバー イワムラの地図',
 
-      footerDesc:
-        '京都・東山 三条通で代々親しまれる理容室「バーバー イワムラ」。赤・白・緑のサインポールが目印です。',
       footerNavHeading: 'メニュー',
       footerInfoHeading: '店舗案内',
       footerHours: '営業時間 8:00〜19:30（月曜・第2・3火曜定休）',
       footerTelLabel: 'ご予約・TEL：',
-      footerCash: 'お支払い：現金のみ',
+      footerCash: 'お支払い：現金・QR決済のみ（カード不可）',
       footerNote: '京都府京都市東山区三条通',
 
       lightboxTitle: '店内・外観写真',
@@ -528,6 +508,7 @@
   const lightboxCaption = document.getElementById('lightbox-caption');
   const lightboxPrev = document.getElementById('lightbox-prev');
   const lightboxNext = document.getElementById('lightbox-next');
+  const lightboxClose = document.getElementById('lightbox-close');
 
   function renderLightboxItem() {
     if (!lightboxImg || !lightboxCaption) return;
@@ -543,6 +524,7 @@
     renderLightboxItem();
     if (lightboxDialog && !lightboxDialog.open) {
       lightboxDialog.showModal();
+      if (lightboxClose) lightboxClose.focus();
     }
   }
 
@@ -609,7 +591,118 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
+  // Ensure fresh visits always start at the top hero section (unless URL has an explicit section hash)
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  if (!window.location.hash) {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }
+
+  // Defer Google Maps iframe src until the Visit Us section approaches the viewport
+  // Prevents the embedded map from stealing focus and auto-scrolling the page on load
+  const mapIframe = document.getElementById('shop-map-iframe');
+  if (mapIframe && mapIframe.dataset.src) {
+    const loadMap = () => {
+      if (!mapIframe.src && mapIframe.dataset.src) {
+        mapIframe.src = mapIframe.dataset.src;
+      }
+    };
+
+    if (window.location.hash === '#visit') {
+      loadMap();
+    } else if ('IntersectionObserver' in window) {
+      const mapObserver = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            loadMap();
+            mapObserver.disconnect();
+          }
+        },
+        { rootMargin: '200px 0px' }
+      );
+      mapObserver.observe(mapIframe);
+    } else {
+      loadMap();
+    }
+
+    document.querySelectorAll('a[href="#visit"]').forEach((link) => {
+      link.addEventListener('click', loadMap, { once: true });
+    });
+  }
+
   // Initialize language & live Kyoto status
   applyLanguage(resolveInitialLang(), false);
   setInterval(updateKyotoOpenStatus, 60000);
+
+  // Scroll-Driven Parallax Fallback for browsers without native view-timeline support
+  if (
+    !CSS.supports('(animation-timeline: view()) and (animation-range: entry)') &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  ) {
+    const heroMedia = document.querySelector('.hero__media');
+    const heroMainImg = document.querySelector('.hero__main-img');
+    const heroInset = document.querySelector('.hero__inset');
+    const galleryFrames = Array.from(document.querySelectorAll('.gallery-card__media'));
+    const activeElements = new Set();
+    let rafId = null;
+
+    const clamp01 = (v) => Math.max(0, Math.min(1, v));
+
+    function updateParallax() {
+      rafId = null;
+      const vh = window.innerHeight || 1;
+
+      if (heroMedia && activeElements.has(heroMedia)) {
+        const r = heroMedia.getBoundingClientRect();
+        const p = clamp01((vh * 0.15 - r.top) / (r.height + vh * 0.15));
+        if (heroMainImg) {
+          const yPct = -5 + p * 10;
+          heroMainImg.style.transform = `translateY(${yPct.toFixed(2)}%) scale(1.12)`;
+        }
+        if (heroInset) {
+          const yPx = 12 - p * 54;
+          heroInset.style.transform = `translateY(${yPx.toFixed(1)}px)`;
+        }
+      }
+
+      galleryFrames.forEach((frame) => {
+        if (!activeElements.has(frame)) return;
+        const img = frame.querySelector('.gallery-card__img');
+        if (!img) return;
+        const r = frame.getBoundingClientRect();
+        const p = clamp01((vh - r.top) / (vh + r.height));
+        const yPct = -7 + p * 14;
+        img.style.transform = `translateY(${yPct.toFixed(2)}%) scale(1.16)`;
+      });
+    }
+
+    function scheduleUpdate() {
+      if (rafId === null) {
+        rafId = requestAnimationFrame(updateParallax);
+      }
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) activeElements.add(entry.target);
+          else activeElements.delete(entry.target);
+        });
+
+        if (activeElements.size > 0) {
+          window.addEventListener('scroll', scheduleUpdate, { passive: true });
+          window.addEventListener('resize', scheduleUpdate, { passive: true });
+          scheduleUpdate();
+        } else {
+          window.removeEventListener('scroll', scheduleUpdate);
+          window.removeEventListener('resize', scheduleUpdate);
+        }
+      },
+      { threshold: 0 }
+    );
+
+    if (heroMedia) observer.observe(heroMedia);
+    galleryFrames.forEach((frame) => observer.observe(frame));
+  }
 })();

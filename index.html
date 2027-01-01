@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#f7f3eb">
   <meta name="format-detection" content="telephone=no">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
   <title>Bar Ber IWAMURA | Kyoto Higashiyama Barbershop — バーバー イワムラ</title>
-  <meta name="description" content="Bar Ber IWAMURA (バーバー イワムラ) is a welcoming family-run barbershop in Kyoto Higashiyama, 3 minutes from Higashiyama Station. Men's cuts, traditional hot-towel shaves, and ladies' shaving. Cash only.">
+  <meta name="description" content="Bar Ber IWAMURA (バーバー イワムラ) is a welcoming family-run barbershop in Kyoto Higashiyama, 3 minutes from Higashiyama Station. Men's cuts, traditional hot-towel shaves, and ladies' shaving. Cash and QR payments only (no cards).">
 
   <!-- Fonts: Editorial Kyoto serif + crisp bilingual sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +25,7 @@
     "name": "Bar Ber IWAMURA (バーバー イワムラ)",
     "description": "Family-run barbershop in Kyoto Higashiyama along Sanjo-dori, known for kind and attentive haircuts, traditional hot-towel shaves, and ladies' shaving. Cash only.",
     "telephone": "+81-75-771-7823",
-    "paymentAccepted": "Cash",
+    "paymentAccepted": "Cash, QR Payment",
     "currenciesAccepted": "JPY",
     "address": {
       "@type": "PostalAddress",
@@ -130,14 +132,14 @@
 
             <div class="fact-tile">
               <span class="fact-tile__label" data-i18n="factPaymentLabel">Payment</span>
-              <span class="fact-tile__value fact-tile__value--cash" data-i18n="factPaymentVal">Cash Only (JPY)</span>
-              <span class="fact-tile__sub" data-i18n="factPaymentSub">No credit cards accepted</span>
+              <span class="fact-tile__value fact-tile__value--cash" data-i18n="factPaymentVal">Cash &amp; QR Only</span>
+              <span class="fact-tile__sub" data-i18n="factPaymentSub">No card payments accepted</span>
             </div>
 
             <div class="fact-tile">
               <span class="fact-tile__label" data-i18n="factAccessLabel">Location</span>
               <span class="fact-tile__value" data-i18n="factAccessVal">Higashiyama Sta.</span>
-              <span class="fact-tile__sub" data-i18n="factAccessSub">3 min walk · 2 parking spaces</span>
+              <span class="fact-tile__sub" data-i18n="factAccessSub">3 min walk from station</span>
             </div>
           </div>
         </div>
@@ -180,9 +182,9 @@
             </svg>
           </div>
           <div>
-            <h2 class="notice-card__title" data-i18n="noticeCashTitle">Cash Only — No Cards</h2>
+            <h2 class="notice-card__title" data-i18n="noticeCashTitle">Cash &amp; QR Only — No Cards</h2>
             <p class="notice-card__text" data-i18n="noticeCashText">
-              Japanese Yen (JPY) cash only. Nearby ATMs on Sanjo-dori.
+              Japanese Yen (JPY) cash &amp; QR payments only. No cards.
             </p>
           </div>
         </article>
@@ -212,7 +214,7 @@
           <div>
             <h2 class="notice-card__title" data-i18n="noticeEarlyTitle">Open Early from 8:00 AM</h2>
             <p class="notice-card__text" data-i18n="noticeEarlyText">
-              Easy morning stop near Heian Shrine. 2 free parking spaces.
+              Easy morning stop along Sanjo-dori near Heian Shrine.
             </p>
           </div>
         </article>
@@ -225,9 +227,6 @@
         <header class="section-header">
           <span class="eyebrow" data-i18n="servicesEyebrow">Menu &amp; Prices</span>
           <h2 class="section-title" data-i18n="servicesTitle">Thoughtful grooming, honest prices</h2>
-          <p class="section-desc" data-i18n="servicesDesc">
-            Select a category below to browse our full menu. All prices are in Japanese Yen (cash only).
-          </p>
         </header>
 
         <div class="menu-tabs" id="menu-tabs">
@@ -453,9 +452,6 @@
         <header class="section-header section-header--center">
           <span class="eyebrow" data-i18n="galleryEyebrow">Inside &amp; Outside</span>
           <h2 class="section-title" data-i18n="galleryTitle">A glimpse of Bar Ber IWAMURA</h2>
-          <p class="section-desc" data-i18n="galleryDesc">
-            Spot our green-and-red barber pole along Sanjo-dori and step inside our bright, calm Higashiyama shop. Select any photo to view it larger.
-          </p>
         </header>
 
         <div class="gallery-grid" id="gallery-grid">
@@ -464,10 +460,6 @@
               <div class="gallery-card__media">
                 <img class="gallery-card__img gallery-card__img--facade" src="./images/facade-final.jpg" width="1086" height="1448" loading="lazy" alt="Exterior facade of Bar Ber IWAMURA in Higashiyama, Kyoto, with warm stucco walls and raised metal lettering" data-i18n-alt="altFacadeVertical">
               </div>
-              <figcaption class="gallery-card__caption">
-                <span data-i18n="cap0">Full view of our two-story Higashiyama storefront</span>
-                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
-              </figcaption>
             </button>
           </figure>
 
@@ -476,10 +468,6 @@
               <div class="gallery-card__media">
                 <img class="gallery-card__img gallery-card__img--entrance" src="./images/entrance-final.jpg" width="1086" height="1448" loading="lazy" alt="Stone entrance pillar with the Bar Ber IWAMURA plaque and glass doorway with warm OPEN sign" data-i18n-alt="altEntrancePlaque">
               </div>
-              <figcaption class="gallery-card__caption">
-                <span data-i18n="cap1">Stone pillar plaque &amp; welcoming glass entrance</span>
-                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
-              </figcaption>
             </button>
           </figure>
 
@@ -488,10 +476,6 @@
               <div class="gallery-card__media">
                 <img class="gallery-card__img" src="./images/interior-final.jpg" width="1448" height="1086" loading="lazy" alt="Clean, bright interior of Bar Ber IWAMURA with navy barber chairs, light wood stations, and warm lighting" data-i18n-alt="altInteriorChairs">
               </div>
-              <figcaption class="gallery-card__caption">
-                <span data-i18n="cap2">Spotless styling stations &amp; classic navy barber chairs</span>
-                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
-              </figcaption>
             </button>
           </figure>
 
@@ -500,10 +484,6 @@
               <div class="gallery-card__media">
                 <img class="gallery-card__img" src="./images/lounge-final.jpg" width="1448" height="1086" loading="lazy" alt="Warm terracotta leather waiting sofa, wooden coat stand, greenery, and reading corner inside Bar Ber IWAMURA" data-i18n-alt="altWaitingLounge">
               </div>
-              <figcaption class="gallery-card__caption">
-                <span data-i18n="cap3">Cozy terracotta waiting lounge &amp; reading corner</span>
-                <span class="gallery-card__zoom" data-i18n="zoomLabel">View</span>
-              </figcaption>
             </button>
           </figure>
         </div>
@@ -516,9 +496,6 @@
         <header class="section-header">
           <span class="eyebrow" data-i18n="visitEyebrow">Visit Us</span>
           <h2 class="section-title" data-i18n="visitTitle">Hours, payment &amp; directions</h2>
-          <p class="section-desc" data-i18n="visitDesc">
-            Conveniently located along Sanjo-dori in Higashiyama — a relaxed stroll from Higashiyama Station, Furukawacho Shopping Street, and the Okazaki cultural district.
-          </p>
         </header>
 
         <div class="visit-grid">
@@ -543,8 +520,8 @@
               <div class="info-row">
                 <dt data-i18n="dtPayment">Payment</dt>
                 <dd>
-                  <span class="payment-highlight" data-i18n="ddCashBadge">Cash Only (Japanese Yen) · No Credit Cards</span>
-                  <span class="info-row__sub" data-i18n="ddCashNote">Credit cards, debit cards, and IC/QR payments are not accepted. Please bring JPY cash.</span>
+                  <span class="payment-highlight" data-i18n="ddCashBadge">Cash &amp; QR Payments Only · No Card Payments</span>
+                  <span class="info-row__sub" data-i18n="ddCashNote">Credit and debit cards are not accepted. Please pay with JPY cash or QR payment.</span>
                 </dd>
               </div>
 
@@ -580,22 +557,19 @@
                   </ul>
                 </dd>
               </div>
-
-              <div class="info-row">
-                <dt data-i18n="dtParking">Parking</dt>
-                <dd data-i18n="ddParking">2 free spaces available next to the shop.</dd>
-              </div>
             </dl>
           </div>
 
           <div class="map-panel">
             <div class="map-frame">
               <iframe
+                id="shop-map-iframe"
                 title="Map showing Bar Ber IWAMURA in Higashiyama, Kyoto"
                 data-i18n-title="mapTitle"
                 loading="lazy"
+                tabindex="-1"
                 referrerpolicy="no-referrer-when-downgrade"
-                src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134&t=&z=16&ie=UTF8&iwloc=&output=embed">
+                data-src="https://maps.google.com/maps?q=%E4%BA%AC%E9%83%BD%E5%BA%9C%E4%BA%AC%E9%83%BD%E5%B8%82%E6%9D%B1%E5%B1%B1%E5%8C%BA%E4%B8%89%E6%9D%A1%E9%80%9A%E7%99%BD%E5%B7%9D%E6%A9%8B%E6%9D%B1%E5%85%A5%E4%BA%8C%E4%B8%81%E7%9B%AE%E8%A5%BF%E7%94%BA134&t=&z=16&ie=UTF8&iwloc=&output=embed">
               </iframe>
             </div>
           </div>
@@ -610,9 +584,6 @@
     <div class="container site-footer__inner">
       <div>
         <p class="footer-brand__name">Bar Ber IWAMURA</p>
-        <p class="footer-brand__desc" data-i18n="footerDesc">
-          A welcoming multi-generational barbershop along Sanjo-dori in Kyoto Higashiyama. Look for our red, white, and green barber pole.
-        </p>
       </div>
 
       <div>
@@ -629,7 +600,7 @@
         <div class="footer-meta">
           <span data-i18n="footerHours">Open 8:00 – 19:30 (Closed Mon, 2nd &amp; 3rd Tue)</span>
           <span><span data-i18n="footerTelLabel">Reservations:</span> <a href="tel:0757717823">075-771-7823</a></span>
-          <span data-i18n="footerCash">Payment: Cash Only (JPY)</span>
+          <span data-i18n="footerCash">Payment: Cash &amp; QR Only (No Cards)</span>
           <span lang="ja">〒605-0037 京都市東山区三条通白川橋東入二丁目西町134</span>
         </div>
       </div>
@@ -647,7 +618,7 @@
       <div class="lightbox-bar">
         <h1 id="lightbox-title" class="lightbox-title" data-i18n="lightboxTitle">Shop Photo</h1>
         <form method="dialog">
-          <button type="submit" class="lightbox-close" autofocus data-i18n="closeBtn">Close</button>
+          <button type="submit" class="lightbox-close" id="lightbox-close" data-i18n="closeBtn">Close</button>
         </form>
       </div>
       <div class="lightbox-stage">
