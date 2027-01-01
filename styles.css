@@ -553,7 +553,7 @@ html[lang="ja"] .eyebrow {
   font-weight: 600;
   line-height: 1.12;
   letter-spacing: -0.015em;
-  margin: 0 0 1.15rem;
+  margin: 0 0 1.65rem;
   color: var(--ink-primary);
   text-wrap: balance;
 }
@@ -564,13 +564,6 @@ html[lang="ja"] .hero__title {
   letter-spacing: 0.02em;
   word-break: auto-phrase;
   line-break: strict;
-}
-
-.hero__lead {
-  font-size: clamp(0.98rem, 1.15vw, 1.08rem);
-  color: var(--ink-secondary);
-  max-inline-size: 36rem;
-  margin: 0 0 1.6rem;
 }
 
 .hero__actions {
@@ -706,40 +699,6 @@ html[lang="ja"] .hero__title {
   block-size: 100%;
   object-fit: cover;
   object-position: center 55%;
-}
-
-.hero__badge {
-  position: absolute;
-  inset-inline-end: 1rem;
-  inset-block-start: 1rem;
-  background: rgba(255, 253, 249, 0.94);
-  backdrop-filter: blur(8px);
-  padding: 0.65rem 0.95rem;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--shadow-md);
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-}
-
-.hero__badge-rating {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: var(--ink-primary);
-}
-
-.hero__badge-stars {
-  color: #c8861e;
-  letter-spacing: 0.05em;
-}
-
-.hero__badge-note {
-  font-size: 0.74rem;
-  color: var(--ink-muted);
 }
 
 @media (max-width: 40rem) {
@@ -1082,108 +1041,6 @@ html[lang="ja"] .menu-group-card__title {
 .price-row__badge {
   margin-inline-start: 0.45rem;
   vertical-align: middle;
-}
-
-/* Traveler Phrase Guide (Native <details> Accordion) */
-.phrase-guide {
-  margin-block-start: 2.25rem;
-  background: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-lg);
-  padding: clamp(1.35rem, 3vw, 2rem);
-  box-shadow: var(--shadow-sm);
-}
-
-.phrase-guide__header {
-  margin-block-end: 1.15rem;
-}
-
-.phrase-guide__title {
-  margin: 0 0 0.35rem;
-  font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 700;
-}
-
-html[lang="ja"] .phrase-guide__title {
-  font-size: 1.25rem;
-}
-
-.phrase-guide__sub {
-  margin: 0;
-  font-size: 0.9rem;
-  color: var(--ink-secondary);
-}
-
-.phrase-accordion {
-  display: grid;
-  gap: 0.65rem;
-}
-
-.phrase-item {
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  background: var(--bg-washi);
-  overflow: clip;
-}
-
-.phrase-item summary {
-  list-style: none;
-  padding: 0.9rem 1.1rem;
-  font-weight: 600;
-  font-size: 0.95rem;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.phrase-item summary::-webkit-details-marker {
-  display: none;
-}
-
-.phrase-item summary::after {
-  content: "+";
-  font-size: 1.25rem;
-  font-weight: 400;
-  color: var(--accent-pine);
-  line-height: 1;
-  flex-shrink: 0;
-  transition: transform 0.2s var(--ease-out);
-}
-
-.phrase-item[open] summary::after {
-  content: "−";
-}
-
-.phrase-item__body {
-  padding: 0 1.1rem 1rem;
-  border-block-start: 1px solid var(--border-subtle);
-  padding-block-start: 0.85rem;
-  display: grid;
-  gap: 0.35rem;
-}
-
-.phrase-item__jp {
-  font-family: var(--font-serif-ja);
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--ink-primary);
-  margin: 0;
-}
-
-.phrase-item__romaji {
-  font-size: 0.85rem;
-  color: var(--accent-pine);
-  font-weight: 600;
-  margin: 0;
-}
-
-.phrase-item__note {
-  font-size: 0.85rem;
-  color: var(--ink-secondary);
-  margin: 0;
 }
 
 /* ==========================================================================
@@ -1648,8 +1505,5 @@ dialog::backdrop {
   .info-actions .btn {
     flex: 1 1 auto;
     min-block-size: 2.65rem;
-  }
-  .phrase-item summary {
-    min-block-size: 3rem;
   }
 }

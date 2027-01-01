@@ -18,8 +18,6 @@
 
       heroEyebrow: 'Kyoto · Higashiyama · Sanjo-dori',
       heroTitle: 'Timeless Kyoto barbering, crafted with quiet care.',
-      heroLead:
-        'Just three minutes from Higashiyama Station, Bar Ber IWAMURA is a multi-generational family barbershop known for attentive cuts, classic hot-towel shaves, and warm neighborhood hospitality — welcoming locals and Kyoto visitors alike.',
       ctaMaps: 'Directions on Google Maps',
       ctaCall: 'Call to Reserve · 075-771-7823',
 
@@ -31,7 +29,6 @@
       factAccessLabel: 'Location',
       factAccessVal: 'Higashiyama Sta.',
       factAccessSub: '3 min walk · 2 parking spaces',
-      heroBadgeNote: 'Beloved Higashiyama local shop',
 
       statusOpen: 'Open now in Kyoto',
       statusClosedToday: 'Closed today (regular holiday)',
@@ -94,17 +91,6 @@
       lblHairColor: 'Hair Color',
       lblBokashiColor: 'Gray Blending (Bokashi Color)',
       lblPerm: 'Perm',
-
-      phraseTitle: 'Helpful Japanese Phrases to Show Your Barber',
-      phraseSub: 'Tap any request below to display it clearly in Japanese on your phone screen.',
-      p1Summary: "I'd like a haircut and shampoo, please.",
-      p1Note: 'Great standard request if you want a haircut and wash without a full face shave.',
-      p2Summary: 'Full course (haircut, shampoo & hot-towel shave), please.',
-      p2Note: 'The classic Japanese barbershop full service — deeply relaxing.',
-      p3Summary: 'Could you cut it like this photo?',
-      p3Note: 'The easiest way to communicate your preferred length and silhouette.',
-      p4Summary: 'Short on the sides and back, leave a little length on top.',
-      p4Note: 'Useful for clean fades, tapers, and classic short cuts.',
 
       galleryEyebrow: 'Inside & Outside',
       galleryTitle: 'A glimpse of Bar Ber IWAMURA',
@@ -178,8 +164,6 @@
 
       heroEyebrow: '京都・東山・三条通',
       heroTitle: '東山の街角で、親切・丁寧な理容を代々。',
-      heroLead:
-        '地下鉄東山駅から徒歩約3分。赤・白・緑のサインポールが目印の「バーバー イワムラ」は、ご家族で営む地域密着の理容室です。丁寧なカットやお顔剃り、女性専用席でのレディースシェービングまで、地元の皆さまも京都観光の方も温かくお迎えいたします。',
       ctaMaps: 'Googleマップで道順を見る',
       ctaCall: 'お電話で予約 · 075-771-7823',
 
@@ -191,7 +175,6 @@
       factAccessLabel: 'アクセス',
       factAccessVal: '地下鉄「東山駅」すぐ',
       factAccessSub: '徒歩約3分・駐車場2台あり',
-      heroBadgeNote: '東山で親しまれる街の床屋さん',
 
       statusOpen: '営業中（京都時間）',
       statusClosedToday: '本日は定休日です',
@@ -254,17 +237,6 @@
       lblHairColor: 'ヘアカラー',
       lblBokashiColor: 'ぼかしカラー',
       lblPerm: 'パーマ',
-
-      phraseTitle: '海外のお客様向け・オーダーフレーズ集',
-      phraseSub: '海外からのお客様がスタッフへ希望を伝えやすい日英フレーズです。タップして開けます。',
-      p1Summary: 'カットとシャンプーをお願いします（Haircut & Shampoo）',
-      p1Note: 'お顔剃りなしのシンプルなカット＋シャンプーをご希望の時に。',
-      p2Summary: 'カット・シャンプー・お顔剃りのフルコースをお願いします',
-      p2Note: '日本の床屋さんならではの蒸しタオルお顔剃り付きコースです。',
-      p3Summary: 'この写真のような感じでお願いします',
-      p3Note: 'スマホの写真を見せながら、長さや雰囲気を伝える際に便利です。',
-      p4Summary: '横と後ろは短め、トップは少し長さを残してください',
-      p4Note: 'すっきり短めのスタイルやフェードをご希望の時に。',
 
       galleryEyebrow: '店舗・店内ギャラリー',
       galleryTitle: 'バーバー イワムラの雰囲気',
